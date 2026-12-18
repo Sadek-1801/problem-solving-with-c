@@ -1,1 +1,8 @@
+# Ignore compiled programs (files with no extension),
+# but keep folders and every file that has an extension (.c, .cpp, .txt, .md ...)
+*
+!*/
+!*.*
+
+# cph extension test-case folders
 .cph/
